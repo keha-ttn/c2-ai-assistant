@@ -1,0 +1,1 @@
+"""AI support assistant (LangGraph agent, tools, prompts)."""

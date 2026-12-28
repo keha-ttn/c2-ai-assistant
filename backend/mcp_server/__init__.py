@@ -1,0 +1,1 @@
+"""MCP server exposing authorized support-ticket operations."""

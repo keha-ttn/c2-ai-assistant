@@ -1,0 +1,1 @@
+"""RAG ingestion and retrieval for the synthetic knowledge pack."""
